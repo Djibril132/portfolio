@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Djibril Zeroual</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-white to-gray-200 text-gray-900">
+  <!-- Header -->
+  <header class="bg-white shadow-lg p-6 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-3xl font-extrabold text-blue-600 tracking-wide">Djibril Zeroual</h1>
+      <nav class="space-x-6 text-lg font-medium">
+        <a href="#about" class="hover:text-blue-600 transition">À propos</a>
+        <a href="#projects" class="hover:text-blue-600 transition">Projets</a>
+        <a href="#certifications" class="hover:text-blue-600 transition">Certifications</a>
+        <a href="#cv" class="hover:text-blue-600 transition">CV</a>
+        <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative text-center py-32 bg-gradient-to-r from-gray-900 via-black to-gray-800 text-white overflow-hidden">
+    <div class="relative z-10">
+      <h2 class="text-5xl font-extrabold mb-6 animate-pulse">Étudiant en Cybersécurité</h2>
+      <p class="max-w-2xl mx-auto text-xl opacity-90">Passionné par la cybersécurité, le développement logiciel, l’infrastructure réseau et l’innovation technologique. Je conçois des projets allant du logiciel à l’électronique connectée.</p>
+      <a href="#projects" class="mt-8 inline-block bg-white text-black font-semibold px-8 py-3 rounded-full shadow hover:bg-gray-200 transition">Voir mes projets</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto py-20 px-6">
+    <h3 class="text-4xl font-bold mb-10 text-center text-blue-700">À propos de moi</h3>
+    <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+      <p class="mb-6 text-lg leading-relaxed">Je m'appelle <strong>Djibril Zeroual</strong>, étudiant en Bachelor de Cybersécurité. Je suis curieux, motivé et j’aime explorer des projets variés allant du développement logiciel à l’IoT. Mon objectif est de mettre mes compétences au service de projets innovants et sécurisés.</p>
+      <ul class="grid md:grid-cols-3 gap-4 text-center">
+        <li class="bg-gray-100 rounded-xl p-4 shadow">💻 <br><strong>Langages</strong><br>Python, C, HTML/CSS, JavaScript, SQL</li>
+        <li class="bg-gray-100 rounded-xl p-4 shadow">⚙️ <br><strong>Outils</strong><br>Git, Linux, Arduino, VirtualBox</li>
+        <li class="bg-gray-100 rounded-xl p-4 shadow">🔐 <br><strong>Domaines</strong><br>Cybersécurité, Réseaux, Bases de données</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="bg-gradient-to-b from-gray-900 to-gray-700 py-20 px-6 text-white">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-4xl font-bold mb-12 text-center text-blue-400">Mes Projets</h3>
+      <div class="grid md:grid-cols-2 gap-10">
+        <!-- Projet 1 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://upload.wikimedia.org/wikipedia/fr/4/46/Pokémon_logo.png" alt="Projet Pokémon" class="rounded-xl mb-4 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Jeu Pokémon en Python</h4>
+          <p class="mb-2">Un jeu codé en Python utilisant la POO, avec gestion des combats et de l’interface.</p>
+          <p class="text-sm text-gray-300">Technologies : Python, POO</p>
+        </div>
+        <!-- Projet 2 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://miro.medium.com/v2/resize:fit:800/1*GnwA9w9G0UXQZGX7W2u5-Q.png" alt="Plateforme Tournois" class="rounded-xl mb-4 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Plateforme de gestion de tournois</h4>
+          <p class="mb-2">Application web collaborative pour organiser et gérer des tournois en ligne.</p>
+          <p class="text-sm text-gray-300">Technologies : HTML, CSS, JS, Python</p>
+        </div>
+        <!-- Projet 3 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Sac à dos intelligent" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Sac à dos intelligent</h4>
+          <p class="mb-2">Prototype IoT intégrant capteurs et microcontrôleurs pour améliorer le quotidien.</p>
+          <p class="text-sm text-gray-300">Technologies : Arduino, IoT</p>
+        </div>
+        <!-- Projet 4 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/1222/1222440.png" alt="Arduino Gamifié" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Système gamifié avec Arduino</h4>
+          <p class="mb-2">Un système interactif basé sur Arduino, conçu pour motiver et gamifier l’apprentissage.</p>
+          <p class="text-sm text-gray-300">Technologies : Arduino, C</p>
+        </div>
+        <!-- Projet 5 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/3208/3208758.png" alt="Infrastructure Réseaux" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Infrastructure Réseaux</h4>
+          <p class="mb-2">Mise en place d’une maquette réseau avec routeurs, switchs et serveurs virtuels, incluant des tests de sécurité.</p>
+          <p class="text-sm text-gray-300">Technologies : Cisco Packet Tracer, VirtualBox, Linux</p>
+        </div>
+        <!-- Projet 6 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/4248/4248443.png" alt="Base de données SQL" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Base de données SQL</h4>
+          <p class="mb-2">Conception et gestion d’une base de données relationnelle avec requêtes avancées et procédures stockées.</p>
+          <p class="text-sm text-gray-300">Technologies : MySQL, PostgreSQL</p>
+        </div>
+        <!-- Projet 7 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Application de sécurité" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Application de sécurité</h4>
+          <p class="mb-2">Développement d’une application Python pour scanner des vulnérabilités basiques dans un réseau local.</p>
+          <p class="text-sm text-gray-300">Technologies : Python, Nmap, Scapy</p>
+        </div>
+        <!-- Projet 8 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/1829/1829589.png" alt="Dashboard Web" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Dashboard Web</h4>
+          <p class="mb-2">Création d’un tableau de bord interactif pour visualiser des données en temps réel.</p>
+          <p class="text-sm text-gray-300">Technologies : JavaScript, Chart.js, API</p>
+        </div>
+        <!-- Projet 9 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Marseille_Logo.svg/2560px-Marseille_Logo.svg.png" alt="Site Marseille" class="rounded-xl mb-4 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Site web pour la ville de Marseille</h4>
+          <p class="mb-2">Conception d’un site web moderne et responsive pour présenter les services et actualités de la ville de Marseille.</p>
+          <p class="text-sm text-gray-300">Technologies : HTML, CSS, JavaScript</p>
+        </div>
+        <!-- Projet 10 -->
+        <div class="bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition transform hover:-translate-y-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" alt="Convertisseur de monnaie" class="rounded-xl mb-4 w-32 mx-auto">
+          <h4 class="text-2xl font-semibold mb-2">Convertisseur de monnaie en Python</h4>
+          <p class="mb-2">Développement d’une application Python permettant de convertir différentes devises en temps réel grâce à une API.</p>
+          <p class="text-sm text-gray-300">Technologies : Python, API Exchange Rates</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="bg-white py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-4xl font-bold mb-12 text-center text-blue-700">Certifications & Formations</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-gray-100 p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-semibold mb-2">🎓 Bac Professionnel - Infrastructure Réseaux</h4>
+          <p class="text-gray-600">Formation orientée sur l’administration réseau, la configuration de serveurs et la cybersécurité de base.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-semibold mb-2">🔐 Certification Cisco (CCNA - en cours)</h4>
+          <p class="text-gray-600">Compétences en configuration et dépannage de réseaux (switchs, routeurs), sécurité réseau et protocoles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CV -->
+  <section id="cv" class="max-w-6xl mx-auto py-20 px-6 text-center">
+    <h3 class="text-4xl font-bold mb-8 text-blue-700">Mon CV</h3>
+    <p class="mb-6 text-lg">Téléchargez mon CV en cliquant ci-dessous :</p>
+    <a href="CV_Djibril_Zeroual.pdf" class="bg-gradient-to-r from-gray-900 to-gray-700 text-white px-10 py-4 rounded-full shadow-lg hover:scale-105 transform transition">📄 Télécharger mon CV</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gradient-to-r from-black to-gray-900 text-white py-20 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-4xl font-bold mb-8 text-blue-400">Contact</h3>
+      <p class="mb-2">📧 <a href="mailto:djibrilzeroual@gmail.com" class="hover:text-blue-300 transition">djibrilzeroual@gmail.com</a></p>
+      <p class="mb-2">🔗 <a href="https://github.com/" class="underline hover:text-blue-400">Mon GitHub</a></p>
+      <p>🔗 <a href="https://www.linkedin.com/in/djibril-zeroual-709165273/" class="underline hover:text-blue-400">Mon LinkedIn</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-950 text-gray-400 text-center py-8">
+    <p>© 2025 Djibril Zeroual - Portfolio | Design avec ❤️ et Tailwind</p>
+  </footer>
+</body>
+</html>
